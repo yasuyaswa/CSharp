@@ -14,7 +14,7 @@ public class MinMax{
             if(a[i]<min){
                 min=a[i];
             }
-            if(a[i]>max){
+            else if(a[i]>max){
                 max= a[i];
             }
         }
