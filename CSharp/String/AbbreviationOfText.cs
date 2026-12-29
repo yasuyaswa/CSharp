@@ -3,15 +3,12 @@ public class AbbreviationOfText
 {
     public static void Abbreviation(string input)
     {
-        string[] words = input.Split(' ', StringSplitOptions.RemoveEmptyEntries);
-        StringBuilder result = new StringBuilder();
+        string[] words = input.Split(' ');
+        
         foreach (string item in words)
         {
-            if (item.Length > 0)
-            {
-                result.Append(item[0]);
-            }
+            Console.Write(char.ToUpper(item[0]));
         }
-        Console.WriteLine(result.ToString().ToUpper());
+        //Console.WriteLine(result.ToString().ToUpper());
     }
 }
